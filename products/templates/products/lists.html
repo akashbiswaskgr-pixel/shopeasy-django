@@ -1,0 +1,11 @@
+<h1>Product List</h1>
+
+<ul>
+    {% for i in data %}
+    <li>
+        <a href="{% url 'products:details' i.id %}">
+            {{ i.name }} - ₹{{ i.price }} - {{ i.stock }}
+        </a>
+    </li>
+    {% endfor %}
+</ul>
